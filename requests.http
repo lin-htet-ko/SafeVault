@@ -1,0 +1,17 @@
+POST http://localhost:5143/auth/register
+Content-Type: application/json
+
+{
+    "email": "example@example.com",
+    "password": "password",
+    "role": "admin"
+}
+
+###
+GET http://localhost:5143/user
+
+###
+GET http://localhost:5143/user/dashboard
+
+###
+GET http://localhost:5143/
