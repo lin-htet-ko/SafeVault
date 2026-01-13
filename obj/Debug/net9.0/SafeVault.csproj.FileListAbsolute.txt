@@ -129,3 +129,4 @@
 /home/linhtetko/Documents/SafeVault/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
 /home/linhtetko/Documents/SafeVault/bin/Debug/net9.0/Microsoft.IdentityModel.Tokens.dll
 /home/linhtetko/Documents/SafeVault/bin/Debug/net9.0/System.IdentityModel.Tokens.Jwt.dll
+/home/linhtetko/Documents/SafeVault/obj/Debug/net9.0/SafeVault.sourcelink.json

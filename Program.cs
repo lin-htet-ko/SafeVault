@@ -17,7 +17,6 @@ builder.Services.AddControllersWithViews();
 builder.Services.AddControllers();
 builder.Services.AddSingleton<AuthService>();
 builder.Services.AddSingleton<TokenService>(new TokenService(secretKey, issuer, audience));
-builder.Services.AddSingleton<UserRepository>();
 
 builder.Services.AddAuthentication(options =>
 {
